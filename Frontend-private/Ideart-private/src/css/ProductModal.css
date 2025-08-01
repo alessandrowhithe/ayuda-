@@ -1,0 +1,148 @@
+/* Estilos generales del modal */
+.popup-fullscreen {
+  position: fixed; /* Posiciona el modal de manera fija */
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5); /* Fondo oscuro semitransparente */
+  display: flex; /* Utiliza flexbox para centrar el contenido */
+  justify-content: center; /* Centra horizontalmente */
+  align-items: center; /* Centra verticalmente */
+  z-index: 9999; /* Asegura que el modal esté por encima de otros elementos */
+}
+
+/* Contenedor del modal */
+.popup-container {
+  background: #ffffff; /* Fondo blanco para el modal */
+  border-radius: 20px; /* Bordes redondeados */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* Sombra para dar profundidad */
+  padding: 20px; /* Espaciado interno */
+  max-width: 800px; /* Ancho máximo */
+  max-height: 90vh; /* Altura máxima */
+  overflow-y: auto; /* Permite desplazamiento si el contenido es demasiado alto */
+  position: relative; /* Para posicionar el botón de cerrar */
+}
+
+/* Botón de cerrar */
+.popup-close {
+  background: transparent; /* Sin fondo */
+  border: none; /* Sin borde */
+  font-size: 24px; /* Tamaño de fuente grande */
+  color: #dc3545; /* Color rojo para el botón de cerrar */
+  cursor: pointer; /* Cambia el cursor al pasar por encima */
+  position: absolute; /* Posiciona el botón en la esquina superior derecha */
+  top: 20px;
+  right: 20px;
+}
+
+/* Títulos */
+h2 {
+  color: #343a40; /* Color gris oscuro para títulos */
+  margin-bottom: 20px; /* Espacio inferior */
+}
+
+
+
+/* Estilos para los inputs y selects */
+input[type="text"],
+input[type="number"],
+select,
+textarea {
+  width: 100%; /* Ancho completo */
+  padding: 10px; /* Espaciado interno */
+  border: 1.8px solid #ced4da; /* Borde gris claro */
+  border-radius: 8px; /* Bordes redondeados */
+  background-color: #f8f9fa; /* Fondo gris claro */
+  transition: border-color 0.3s ease; /* Transición suave para el borde */
+}
+
+/* Estilos para los inputs en foco */
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #007bff; /* Borde azul en foco */
+  outline: none; /* Sin contorno */
+}
+
+/* Estilo para los botones */
+.popup-actions {
+  display: flex; /* Utiliza flexbox para alinear los botones */
+  gap: 10px; /* Espacio entre botones */
+}
+
+/* Estilo para el botón guardar */
+.popup-actions .save {
+  background-color: #ff69b4; /* Rosa para guardar */
+  color: white; /* Texto blanco */
+  padding: 10px 20px; /* Espaciado interno */
+  border: none; /* Sin borde */
+  border-radius: 8px; /* Bordes redondeados */
+  cursor: pointer; /* Cambia el cursor al pasar por encima */
+  transition: background-color 0.3s ease; /* Transición suave para el fondo */
+}
+
+.popup-actions .save:hover {
+  background-color: #ff1493; /* Rosa más oscuro al pasar el mouse */
+}
+
+/* Estilo para el botón cancelar */
+.popup-actions .cancel {
+  background-color: white; /* Fondo blanco para cancelar */
+  color: #ff69b4; /* Texto rosa */
+  padding: 10px 20px; /* Espaciado interno */
+  border: 2px solid #ff69b4; /* Borde rosa */
+  border-radius: 8px; /* Bordes redondeados */
+  cursor: pointer; /* Cambia el cursor al pasar por encima */
+  transition: background-color 0.3s ease; /* Transición suave para el fondo */
+}
+
+.popup-actions .cancel:hover {
+  background-color: #ff69b4; /* Fondo rosa al pasar el mouse */
+  color: white; /* Texto blanco al pasar el mouse */
+}
+
+/* Estilo para mensajes de error */
+.error {
+  color: #d93025; /* Rojo para mensajes de error */
+  font-size: 0.85rem; /* Tamaño de fuente más pequeño */
+  margin-top: 5px; /* Espacio superior */
+}
+
+/* Estilo para la previsualización de imágenes */
+.img-preview {
+  display: grid; /* Utiliza grid para la disposición de imágenes */
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); /* Columnas responsivas */
+  gap: 10px; /* Espacio entre imágenes */
+  margin-bottom: 20px; /* Espacio inferior */
+}
+
+.img-preview img {
+  width: 100%; /* Ancho completo */
+  height: 150px; /* Altura fija */
+  object-fit: cover; /* Mantiene la relación de aspecto */
+  border-radius: 8px; /* Bordes redondeados */
+  border: 2px solid #007bff; /* Borde azul para las imágenes */
+}
+
+/* Estilo para el botón de eliminar imagen */
+.img-preview button {
+  position: absolute; /* Posiciona el botón sobre la imagen */
+  top: 5px; /* Espacio superior */
+  right: 5px; /* Espacio derecho */
+  background: rgba(255, 0, 0, 0.8); /* Fondo rojo semitransparente */
+  color: white; /* Texto blanco */
+  border: none; /* Sin borde */
+  border-radius: 50%; /* Bordes redondeados */
+  width: 24px; /* Ancho fijo */
+  height: 24px; /* Altura fija */
+  cursor: pointer; /* Cambia el cursor al pasar por encima */
+}
+
+/* Estilos responsivos */
+@media (max-width: 768px) {
+  .popup-container {
+    width: 90%; /* Ancho del modal en pantallas pequeñas */
+    padding: 15px; /* Espaciado interno reducido */
+  }
+}

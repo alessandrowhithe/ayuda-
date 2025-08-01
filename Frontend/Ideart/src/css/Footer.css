@@ -1,0 +1,89 @@
+.footer {
+  background-color: #c2ded1;
+  text-align: center;
+  padding: 2rem 1rem;
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+}
+
+.footer .title {
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.footer p {
+  margin: 0.4rem 0;
+  text-align: center;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.footer .social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 1.4rem;
+  margin: 1rem 0;
+}
+
+.footer .social-icons a {
+  color: #333;
+  transition: transform 0.2s ease;
+}
+
+.footer .social-icons a:hover {
+  transform: scale(1.2);
+}
+
+.footer a {
+  color: inherit; 
+  text-decoration: underline;
+}
+
+.footer a:visited,
+.footer a:hover,
+.footer a:active {
+  color: inherit; 
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 1.5rem 1rem;
+  }
+
+  .footer .title {
+    font-size: 1rem;
+  }
+
+  .footer p {
+    font-size: 0.95rem;
+    max-width: 100%;
+  }
+
+  .footer .social-icons {
+    gap: 16px;
+    font-size: 1.2rem;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 1rem 0.5rem;
+  }
+
+  .footer .title {
+    font-size: 0.95rem;
+  }
+
+  .footer p {
+    font-size: 0.875rem;
+  }
+
+  .footer .social-icons {
+    gap: 12px;
+    font-size: 1rem;
+  }
+}
